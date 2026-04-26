@@ -1,0 +1,27 @@
+{
+  "name": "flomo-sync",
+  "version": "1.0.0",
+  "description": "Flomo 双向同步插件",
+  "main": "main.js",
+  "scripts": {
+    "dev": "node esbuild.config.mjs",
+    "build": "tsc -noEmit && node esbuild.config.mjs production"
+  },
+  "keywords": [
+    "obsidian",
+    "flomo",
+    "sync"
+  ],
+  "author": "wtc",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "builtin-modules": "^3.3.0",
+    "esbuild": "^0.19.0",
+    "obsidian": "latest",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "playwright": "^1.59.1"
+  }
+}
